@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product 1</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#000000;
+}
+
+.container{
+    width:1100px;
+    margin:60px auto;
+    background:rgb(255, 255, 255);
+    padding:40px;
+    display:flex;
+    gap:60px;
+    border-radius:10px;
+}
+
+.product-image img{
+    width:500px;
+    border-radius:8px;
+}
+
+.product-info{
+    max-width:400px;
+}
+
+.product-info h1{
+    margin:0;
+    font-size:32px;
+    color:#000000;
+}
+
+.product-info h2{
+    margin:10px 0 20px;
+    font-weight:normal;
+    color:#000000;
+}
+
+.price{
+    font-size:22px;
+    margin:15px 0;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#888;
+    margin-right:10px;
+}
+
+.new-price{
+    color:rgb(9, 255, 0);
+    font-weight:bold;
+}
+
+.discount{
+    color:rgb(30, 255, 0);
+}
+
+button {
+  padding: 10px 20px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #00000080;
+  text-shadow: none;
+  background: transparent;
+  cursor: pointer;
+  box-shadow: transparent;
+  border: 1px solid #00000080;
+  transition: 0.5s ease;
+  user-select: none;
+}
+
+#btn:hover,
+:focus {
+  color: #ffffff;
+  background: #008cff;
+  border: 1px solid #008cff;
+  text-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff, 0 0 20px #ffffff;
+  box-shadow: 0 0 5px #008cff, 0 0 20px #008cff, 0 0 50px #008cff,
+    0 0 100px #008cff;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="product-image">
+<img src="https://cdn.discordapp.com/attachments/1386688342116274321/1490400347477246292/IMG_1061.png?ex=69d3eafd&is=69d2997d&hm=5c64b8029277021b97764d178b6401359143d7e35f9799ec3510a905c1bf2edc&">
+</div>
+
+<div class="product-info">
+
+<h1>Zingjir Dore</h1>
+<h2>Argjend 925</h2>
+
+<div class="price">
+<span class="new-price">$21.00</span>
+</div>
+
+
+<a href="https://www.instagram.com/argjendaria.beni?igsh=MTY2amR5eTBzbDd3bA=="><button id="btn">Buy Now!</button></a>
+
+</div>
+
+</div>
+
+</body>
+</html>
